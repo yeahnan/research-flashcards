@@ -1,5 +1,5 @@
 window.FLASHCARD_DATA = {
-  "updatedAt": "2026-12-13 22:31",
+  "updatedAt": "2026-12-14 00:00",
   "docId": "1q_DXv195HaOhiS5G5XkywKmvhE3BzzCqva3voNne8kk",
   "total": 52,
   "cards": [
@@ -8,7 +8,7 @@ window.FLASHCARD_DATA = {
       "en": "participatory urban planning",
       "zh": "参与式城市规划",
       "type": "短语",
-      "cat": "城市规划与空间研究",
+      "cat": "空间规划与GIS",
       "group": "空间规划与GIS",
       "example": "In participatory urban planning, gathering local knowledge is a frequent task."
     },
@@ -17,7 +17,7 @@ window.FLASHCARD_DATA = {
       "en": "top-down planning",
       "zh": "自上而下规划",
       "type": "短语",
-      "cat": "城市规划与空间研究",
+      "cat": "空间规划与GIS",
       "group": "空间规划与GIS",
       "example": "Unlike top-down planning led mainly by experts, participatory planning values citizen input."
     },
@@ -26,7 +26,7 @@ window.FLASHCARD_DATA = {
       "en": "built cultural heritage",
       "zh": "建成文化遗产",
       "type": "短语",
-      "cat": "文化遗产研究",
+      "cat": "文化遗产与景观",
       "group": "文化遗产与景观",
       "example": "Built cultural heritage is often evaluated by experts without consulting local residents."
     },
@@ -35,7 +35,7 @@ window.FLASHCARD_DATA = {
       "en": "intangible cultural heritage",
       "zh": "非物质文化遗产",
       "type": "短语",
-      "cat": "文化遗产研究",
+      "cat": "文化遗产与景观",
       "group": "文化遗产与景观",
       "example": "Place-based memories reveal valuable knowledge about the intangible aspects of heritage."
     },
@@ -44,7 +44,7 @@ window.FLASHCARD_DATA = {
       "en": "cultural landscape",
       "zh": "文化景观",
       "type": "短语",
-      "cat": "文化遗产与景观研究",
+      "cat": "文化遗产与景观",
       "group": "文化遗产与景观",
       "example": "The cultural landscape combines natural features with archaeological and ethnographic heritage."
     },
@@ -53,7 +53,7 @@ window.FLASHCARD_DATA = {
       "en": "ethnographic heritage",
       "zh": "民族志遗产",
       "type": "短语",
-      "cat": "文化遗产与民族志",
+      "cat": "文化遗产与景观",
       "group": "文化遗产与景观",
       "example": "The region is distinguished by its archaeological, historic, and ethnographic heritage."
     },
@@ -62,8 +62,8 @@ window.FLASHCARD_DATA = {
       "en": "ethnographic component",
       "zh": "民族志部分/维度",
       "type": "短语",
-      "cat": "研究方法与民族志",
-      "group": "文化遗产与景观",
+      "cat": "研究与实验方法",
+      "group": "研究与实验方法",
       "example": "A strong ethnographic component was added through resident interviews."
     },
     {
@@ -71,7 +71,7 @@ window.FLASHCARD_DATA = {
       "en": "crowdsourcing",
       "zh": "众包",
       "type": "单词",
-      "cat": "研究方法与数据采集",
+      "cat": "研究与实验方法",
       "group": "研究与实验方法",
       "example": "Crowdsourcing helps collect viewpoints and experiences from a broad public."
     },
@@ -80,7 +80,7 @@ window.FLASHCARD_DATA = {
       "en": "public participation GIS (PPGIS)",
       "zh": "公众参与地理信息系统",
       "type": "短语",
-      "cat": "空间分析与地理信息",
+      "cat": "空间规划与GIS",
       "group": "空间规划与GIS",
       "example": "Crowdsourcing with public participation GIS links local values to specific places."
     },
@@ -89,7 +89,7 @@ window.FLASHCARD_DATA = {
       "en": "place-based memories / experiences",
       "zh": "基于场所的记忆/体验",
       "type": "短语",
-      "cat": "文化遗产与空间研究",
+      "cat": "文化遗产与景观",
       "group": "文化遗产与景观",
       "example": "Social media provides visual representations of place-based experiences."
     },
@@ -98,7 +98,7 @@ window.FLASHCARD_DATA = {
       "en": "borderland / transborder landscape",
       "zh": "边境地带 / 跨境景观",
       "type": "短语",
-      "cat": "地理与景观研究",
+      "cat": "文化遗产与景观",
       "group": "文化遗产与景观",
       "example": "The study examines the historical development of a transborder river landscape."
     },
@@ -107,7 +107,7 @@ window.FLASHCARD_DATA = {
       "en": "economic marginalization",
       "zh": "经济边缘化",
       "type": "短语",
-      "cat": "社会经济与区域研究",
+      "cat": "文化遗产与景观",
       "group": "文化遗产与景观",
       "example": "The rural borderland has recently experienced economic marginalization."
     },
@@ -116,7 +116,7 @@ window.FLASHCARD_DATA = {
       "en": "agropastoral",
       "zh": "农牧结合的 / 农牧业相关的",
       "type": "单词",
-      "cat": "土地利用与农业研究",
+      "cat": "文化遗产与景观",
       "group": "文化遗产与景观",
       "example": "Residents recalled past agropastoral land use in interviews."
     },
@@ -125,7 +125,7 @@ window.FLASHCARD_DATA = {
       "en": "Historic Landscape Characterization (HLC)",
       "zh": "历史景观特征评估/特征化",
       "type": "短语",
-      "cat": "景观研究方法",
+      "cat": "文化遗产与景观",
       "group": "文化遗产与景观",
       "example": "The study implements principles of Historic Landscape Characterization."
     },
@@ -134,7 +134,7 @@ window.FLASHCARD_DATA = {
       "en": "toponyms",
       "zh": "地名",
       "type": "单词",
-      "cat": "景观与文化研究",
+      "cat": "文化遗产与景观",
       "group": "文化遗产与景观",
       "example": "Recollection of toponyms helped residents characterize the local landscape."
     },
@@ -143,8 +143,8 @@ window.FLASHCARD_DATA = {
       "en": "empirical landscape analyses",
       "zh": "实证景观分析",
       "type": "短语",
-      "cat": "研究方法与空间分析",
-      "group": "空间规划与GIS",
+      "cat": "研究与实验方法",
+      "group": "研究与实验方法",
       "example": "Ethnographic GIS layers were used to complement empirical landscape analyses."
     },
     {
@@ -152,7 +152,7 @@ window.FLASHCARD_DATA = {
       "en": "embodied",
       "zh": "具身的 / 身体力行的",
       "type": "单词",
-      "cat": "文化与表演研究",
+      "cat": "文化遗产与景观",
       "group": "文化遗产与景观",
       "example": "Dance traditions are embodied practices rather than static objects."
     },
@@ -161,7 +161,7 @@ window.FLASHCARD_DATA = {
       "en": "ephemeral",
       "zh": "短暂的 / 稍纵即逝的",
       "type": "单词",
-      "cat": "文化与景观研究",
+      "cat": "文化遗产与景观",
       "group": "文化遗产与景观",
       "example": "Performances create ephemeral cultural spaces that change over time."
     },
@@ -170,7 +170,7 @@ window.FLASHCARD_DATA = {
       "en": "spatiotemporal",
       "zh": "时空的",
       "type": "单词",
-      "cat": "空间分析与地理信息",
+      "cat": "空间规划与GIS",
       "group": "空间规划与GIS",
       "example": "The study examines spatiotemporal performance patterns across a full year."
     },
@@ -188,7 +188,7 @@ window.FLASHCARD_DATA = {
       "en": "ensembles / troupes",
       "zh": "演出团体 / 舞团、剧团",
       "type": "单词",
-      "cat": "文化与表演研究",
+      "cat": "文化遗产与景观",
       "group": "文化遗产与景观",
       "example": "Local troupes travel across regions during seasonal festivals."
     },
@@ -197,7 +197,7 @@ window.FLASHCARD_DATA = {
       "en": "geocoded",
       "zh": "地理编码的",
       "type": "单词",
-      "cat": "空间分析与地理信息",
+      "cat": "空间规划与GIS",
       "group": "空间规划与GIS",
       "example": "The compiled dataset was geocoded and visualised in QGIS."
     },
@@ -206,7 +206,7 @@ window.FLASHCARD_DATA = {
       "en": "infrastructural hurdles",
       "zh": "基础设施障碍 / 软硬件限制",
       "type": "短语",
-      "cat": "研究方法与技术局限",
+      "cat": "研究与实验方法",
       "group": "研究与实验方法",
       "example": "Technical difficulties and infrastructural hurdles slowed data processing."
     },
@@ -224,7 +224,7 @@ window.FLASHCARD_DATA = {
       "en": "ablation study",
       "zh": "消融实验",
       "type": "短语",
-      "cat": "实验与研究方法",
+      "cat": "研究与实验方法",
       "group": "研究与实验方法",
       "example": "An ablation study tests how removing a component affects model performance."
     },
@@ -233,7 +233,7 @@ window.FLASHCARD_DATA = {
       "en": "sensitivity analysis",
       "zh": "敏感度分析",
       "type": "短语",
-      "cat": "实验与研究方法",
+      "cat": "研究与实验方法",
       "group": "研究与实验方法",
       "example": "Sensitivity analysis evaluates how parameter changes influence outcomes."
     },
@@ -242,7 +242,7 @@ window.FLASHCARD_DATA = {
       "en": "baseline",
       "zh": "基线 / 基准模型",
       "type": "单词",
-      "cat": "实验与研究方法",
+      "cat": "研究与实验方法",
       "group": "研究与实验方法",
       "example": "New methods are evaluated against a standard baseline."
     },
@@ -251,7 +251,7 @@ window.FLASHCARD_DATA = {
       "en": "SOTA (State-of-the-Art)",
       "zh": "当前最优水平",
       "type": "短语",
-      "cat": "实验与研究方法",
+      "cat": "研究与实验方法",
       "group": "研究与实验方法",
       "example": "A baseline is a reference point, whereas SOTA refers to top current performance."
     },
@@ -287,7 +287,7 @@ window.FLASHCARD_DATA = {
       "en": "cultural disdain",
       "zh": "文化上的轻视 / 鄙视",
       "type": "短语",
-      "cat": "社会与文化研究",
+      "cat": "文化遗产与景观",
       "group": "文化遗产与景观",
       "example": "Cultural disdain for the countryside can accelerate memory loss."
     },
@@ -386,8 +386,8 @@ window.FLASHCARD_DATA = {
       "en": "implement",
       "zh": "实施 / 落实",
       "type": "单词",
-      "cat": "研究方法与写作",
-      "group": "学术论文写作",
+      "cat": "研究与实验方法",
+      "group": "研究与实验方法",
       "example": "Researchers implemented the framework across multiple case sites."
     },
     {
@@ -395,8 +395,8 @@ window.FLASHCARD_DATA = {
       "en": "apply",
       "zh": "应用 / 运用",
       "type": "单词",
-      "cat": "研究方法与写作",
-      "group": "学术论文写作",
+      "cat": "研究与实验方法",
+      "group": "研究与实验方法",
       "example": "A participatory mapping method was applied to reconstruct movement."
     },
     {
@@ -404,7 +404,7 @@ window.FLASHCARD_DATA = {
       "en": "input (into)",
       "zh": "输入 / 录入（至……）",
       "type": "固定搭配",
-      "cat": "数据处理与 GIS",
+      "cat": "空间规划与GIS",
       "group": "空间规划与GIS",
       "example": "Interview data were input into a GIS database for mapping."
     },
@@ -440,7 +440,7 @@ window.FLASHCARD_DATA = {
       "en": "Apart from that,",
       "zh": "除此之外 / 除此以外",
       "type": "短语",
-      "cat": "学术论文写作衔接",
+      "cat": "学术论文写作",
       "group": "学术论文写作",
       "example": "Apart from that, social media offers visual evidence of local experiences."
     },
@@ -449,7 +449,7 @@ window.FLASHCARD_DATA = {
       "en": "it is evident that ...",
       "zh": "显然…… / 可以明显看出……",
       "type": "句子",
-      "cat": "学术论文写作结论",
+      "cat": "学术论文写作",
       "group": "学术论文写作",
       "example": "It is evident that multi-method crowdsourcing can support local assessment."
     },
@@ -458,7 +458,7 @@ window.FLASHCARD_DATA = {
       "en": "The novelty of this study lies in ..., unlike ..., where ...",
       "zh": "本研究的创新点在于……，这不同于……，在后者中……",
       "type": "句子",
-      "cat": "学术论文写作创新点",
+      "cat": "学术论文写作",
       "group": "学术论文写作",
       "example": "The novelty of this study lies in its local focus, unlike institutional archives, where records are readily available."
     },
@@ -467,7 +467,7 @@ window.FLASHCARD_DATA = {
       "en": "It shows how ..., while acknowledging ...",
       "zh": "它展示了如何……，同时也承认了……",
       "type": "句子",
-      "cat": "学术论文写作总结与局限",
+      "cat": "学术论文写作",
       "group": "学术论文写作",
       "example": "It shows how spatial tools reveal patterns, while acknowledging the complexities of cultural representation."
     }
