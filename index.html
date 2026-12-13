@@ -916,19 +916,54 @@
       };
     }
 
-    function speak(text) {
+    let currentUtterance = null;
+    function speak(text, btnEl) {
       if (!('speechSynthesis' in window)) return;
-      window.speechSynthesis.cancel();
-      const u = new SpeechSynthesisUtterance(text.replace(/\.\.\./g, ' '));
-      u.lang = 'en-US';
-      if (!preferredVoice) preferredVoice = pickBestVoice();
-      if (preferredVoice) {
-        u.voice = preferredVoice;
-        u.lang = preferredVoice.lang;
+      const synth = window.speechSynthesis;
+      const cleanText = String(text || '').replace(/\.\.\./g, ' ').trim();
+      if (!cleanText) return;
+
+      const doSpeak = (useVoice) => {
+        const u = new SpeechSynthesisUtterance(cleanText);
+        u.lang = 'en-US';
+        if (useVoice) {
+          if (!preferredVoice) preferredVoice = pickBestVoice();
+          if (preferredVoice) {
+            u.voice = preferredVoice;
+            u.lang = preferredVoice.lang || 'en-US';
+          }
+        }
+        u.rate = state.slowSpeech ? 0.75 : 0.96;
+        u.pitch = 1.0;
+        u.volume = 1.0;
+
+        if (btnEl) {
+          const orig = btnEl.dataset.origText || btnEl.textContent;
+          btnEl.dataset.origText = orig;
+          btnEl.textContent = '🔊 朗读中...';
+          const reset = () => { btnEl.textContent = orig; };
+          u.onend = reset;
+          u.onerror = () => {
+            reset();
+            if (useVoice) doSpeak(false);
+          };
+        } else {
+          u.onerror = () => {
+            if (useVoice) doSpeak(false);
+          };
+        }
+
+        currentUtterance = u; // 防止 iOS GC 回收 utterance 导致中断
+        if (synth.paused) synth.resume();
+        synth.speak(u);
+      };
+
+      if (synth.speaking || synth.pending) {
+        synth.cancel();
+        setTimeout(() => doSpeak(true), 60);
+      } else {
+        doSpeak(true);
       }
-      u.rate = state.slowSpeech ? 0.75 : 0.96;
-      u.pitch = 1.0;
-      window.speechSynthesis.speak(u);
     }
 
     // 渲染顶部段位与统计
@@ -1203,11 +1238,11 @@
     });
     document.getElementById('speak-en-btn').addEventListener('click', (e) => {
       e.stopPropagation();
-      if (sessionQueue[0]) speak(sessionQueue[0].en);
+      if (sessionQueue[0]) speak(sessionQueue[0].en, e.currentTarget);
     });
     document.getElementById('speak-ex-btn').addEventListener('click', (e) => {
       e.stopPropagation();
-      if (sessionQueue[0]?.example) speak(sessionQueue[0].example);
+      if (sessionQueue[0]?.example) speak(sessionQueue[0].example, e.currentTarget);
     });
     document.getElementById('btn-forgot').addEventListener('click', () => rateCard('forgot'));
     document.getElementById('btn-tomorrow').addEventListener('click', () => rateCard('tomorrow'));
