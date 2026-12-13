@@ -1017,7 +1017,9 @@
       renderStudyCard();
     }
 
-    function renderStudyCard() {
+    let hasAutoSpokenFirst = false;
+
+    function renderStudyCard(autoSpeak = true) {
       const total = sessionQueue.length + sessionDone;
       const pct = total ? Math.round((sessionDone / total) * 100) : 0;
       document.getElementById('session-label').textContent = `本局进度 ${sessionDone} / ${total}`;
@@ -1043,7 +1045,28 @@
 
       isFlipped = false;
       document.getElementById('card-inner').classList.remove('flipped');
+
+      if (autoSpeak && state.soundOn) {
+        setTimeout(() => {
+          if (sessionQueue[0]?.id === card.id) {
+            speak(card.en);
+          }
+        }, 120);
+      }
     }
+
+    // 兼容 iPhone Safari：首次触碰屏幕时解锁语音引擎，若第一张卡未成功自动读则补读
+    function unlockSpeechOnFirstTap() {
+      if (hasAutoSpokenFirst) return;
+      hasAutoSpokenFirst = true;
+      if (state.soundOn && sessionQueue[0] && !window.speechSynthesis?.speaking) {
+        speak(sessionQueue[0].en);
+      }
+      document.removeEventListener('touchstart', unlockSpeechOnFirstTap);
+      document.removeEventListener('click', unlockSpeechOnFirstTap);
+    }
+    document.addEventListener('touchstart', unlockSpeechOnFirstTap, { passive: true });
+    document.addEventListener('click', unlockSpeechOnFirstTap);
 
     function checkInToday() {
       const today = todayStr();
