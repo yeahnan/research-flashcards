@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-14 00:00",
+  "updatedAt": "2026-12-15 20:35",
   "docId": "1q_DXv195HaOhiS5G5XkywKmvhE3BzzCqva3voNne8kk",
-  "total": 52,
+  "total": 99,
   "cards": [
     {
       "id": "878f4128f6",
@@ -470,6 +470,429 @@
       "cat": "学术论文写作",
       "group": "学术论文写作",
       "example": "It shows how spatial tools reveal patterns, while acknowledging the complexities of cultural representation."
+    },
+    {
+      "id": "f6b8791484",
+      "en": "Methodological Pipeline",
+      "zh": "方法论流程 / 研究技术路线",
+      "type": "短语",
+      "cat": "研究与实验方法",
+      "group": "研究与实验方法",
+      "example": "The methodological pipeline consists of fieldwork, data processing, and spatial analysis."
+    },
+    {
+      "id": "e40b2141a2",
+      "en": "Fieldwork phase",
+      "zh": "田野调查阶段",
+      "type": "短语",
+      "cat": "研究与实验方法",
+      "group": "研究与实验方法",
+      "example": "Interviews and local records were gathered during the fieldwork phase."
+    },
+    {
+      "id": "2068ac2034",
+      "en": "Team Listing and Engagement",
+      "zh": "团队/团体名录梳理与沟通动员",
+      "type": "短语",
+      "cat": "研究与实验方法",
+      "group": "研究与实验方法",
+      "example": "Team listing and engagement helped establish trust with local performers."
+    },
+    {
+      "id": "caad3280c6",
+      "en": "Data Standardisation",
+      "zh": "数据标准化",
+      "type": "短语",
+      "cat": "空间规划与GIS",
+      "group": "空间规划与GIS",
+      "example": "Data standardisation ensured consistent formats across diverse archival records."
+    },
+    {
+      "id": "a06e5e49b2",
+      "en": "Dataset Curation and Cleaning",
+      "zh": "数据集整理与清洗",
+      "type": "短语",
+      "cat": "研究与实验方法",
+      "group": "研究与实验方法",
+      "example": "Dataset curation and cleaning removed duplicate entries before spatial mapping."
+    },
+    {
+      "id": "8950ab7995",
+      "en": "Spatial Visualization and Analysis",
+      "zh": "空间可视化与分析",
+      "type": "短语",
+      "cat": "空间规划与GIS",
+      "group": "空间规划与GIS",
+      "example": "Spatial visualization and analysis revealed seasonal clustering patterns."
+    },
+    {
+      "id": "1dbd0c9ef2",
+      "en": "Qualitative triangulation and interpretation",
+      "zh": "定性三角互证与阐释",
+      "type": "短语",
+      "cat": "研究与实验方法",
+      "group": "研究与实验方法",
+      "example": "Qualitative triangulation and interpretation cross-checked map outputs against interviews."
+    },
+    {
+      "id": "0236621a0a",
+      "en": "local perceptions",
+      "zh": "在地认知 / 居民视角",
+      "type": "短语",
+      "cat": "文化遗产与景观",
+      "group": "文化遗产与景观",
+      "example": "Local perceptions play a vital role in defining cultural landscapes."
+    },
+    {
+      "id": "d2b6516012",
+      "en": "on the radar of ...",
+      "zh": "进入……的视野 / 受到……关注",
+      "type": "固定搭配",
+      "cat": "学术论文写作",
+      "group": "学术论文写作",
+      "example": "Community values have been on the radar of heritage researchers for decades."
+    },
+    {
+      "id": "1ad069ac27",
+      "en": "participatory mapping framework",
+      "zh": "参与式制图框架",
+      "type": "短语",
+      "cat": "空间规划与GIS",
+      "group": "空间规划与GIS",
+      "example": "A participatory mapping framework was tailored to the local case study area."
+    },
+    {
+      "id": "06f5a1191f",
+      "en": "tailored to",
+      "zh": "为……量身定制 / 结合……调整",
+      "type": "固定搭配",
+      "cat": "学术论文写作",
+      "group": "学术论文写作",
+      "example": "The survey design was tailored to the cultural context of southern Italy."
+    },
+    {
+      "id": "2931047224",
+      "en": "online map-based survey",
+      "zh": "基于地图的在线问卷/调研",
+      "type": "短语",
+      "cat": "空间规划与GIS",
+      "group": "空间规划与GIS",
+      "example": "An online map-based survey allowed residents to mark valued heritage sites."
+    },
+    {
+      "id": "27045839d5",
+      "en": "brought to the fore",
+      "zh": "凸显出来 / 推到前台",
+      "type": "固定搭配",
+      "cat": "学术论文写作",
+      "group": "学术论文写作",
+      "example": "The survey results brought to the fore residents' perceptions of everyday heritage."
+    },
+    {
+      "id": "705d93bf42",
+      "en": "spatial planning strategies",
+      "zh": "空间规划策略",
+      "type": "短语",
+      "cat": "空间规划与GIS",
+      "group": "空间规划与GIS",
+      "example": "Public mapping data can inform future spatial planning strategies."
+    },
+    {
+      "id": "2ada23ad0d",
+      "en": "Co-Design",
+      "zh": "共创设计 / 协同设计",
+      "type": "单词",
+      "cat": "空间规划与GIS",
+      "group": "空间规划与GIS",
+      "example": "Co-design engages citizens and planners together in shaping public spaces."
+    },
+    {
+      "id": "1d06eb9bbe",
+      "en": "Democratisation",
+      "zh": "民主化",
+      "type": "单词",
+      "cat": "文化遗产与景观",
+      "group": "文化遗产与景观",
+      "example": "PPGIS supports the democratisation of heritage assessment and planning."
+    },
+    {
+      "id": "2ae2c2f683",
+      "en": "Maptionnaire",
+      "zh": "在线参与式地图问卷平台（PPGIS工具）",
+      "type": "单词",
+      "cat": "空间规划与GIS",
+      "group": "空间规划与GIS",
+      "example": "Maptionnaire was used to collect place-based survey responses from the public."
+    },
+    {
+      "id": "20bc5c63c0",
+      "en": "... have been on the radar of ... for a long time, but very few studies have focused on ...",
+      "zh": "……长期以来一直受到……的关注，但很少有研究聚焦于……",
+      "type": "句子",
+      "cat": "学术论文写作",
+      "group": "学术论文写作",
+      "example": "Local perceptions have been on the radar of scholars for a long time, but very few studies have focused on integrating them into planning practice."
+    },
+    {
+      "id": "73aadd0654",
+      "en": "Traditional Owners",
+      "zh": "传统所有者 / 原住民传统守护者",
+      "type": "短语",
+      "cat": "文化遗产与景观",
+      "group": "文化遗产与景观",
+      "example": "The Barapa are the Traditional Owners of the lands around the Murray River."
+    },
+    {
+      "id": "e909c2d706",
+      "en": "Country",
+      "zh": "原住民语境下的家园/祖地",
+      "type": "单词",
+      "cat": "文化遗产与景观",
+      "group": "文化遗产与景观",
+      "example": "In Australian Indigenous contexts, Country encompasses land, water, stories, and spiritual ties."
+    },
+    {
+      "id": "e1357c21a2",
+      "en": "natural resource agencies",
+      "zh": "自然资源管理机构",
+      "type": "短语",
+      "cat": "空间规划与GIS",
+      "group": "空间规划与GIS",
+      "example": "Indigenous groups collaborate with natural resource agencies to map water-related cultural assets."
+    },
+    {
+      "id": "11f44d8de7",
+      "en": "cultural assets",
+      "zh": "文化资产 / 文化资源",
+      "type": "短语",
+      "cat": "文化遗产与景观",
+      "group": "文化遗产与景观",
+      "example": "Participatory mapping helps identify cultural assets on traditional lands."
+    },
+    {
+      "id": "c672bfc8a7",
+      "en": "participatory cultural mapping",
+      "zh": "参与式文化制图",
+      "type": "短语",
+      "cat": "空间规划与GIS",
+      "group": "空间规划与GIS",
+      "example": "Participatory cultural mapping demonstrates community connections to water and landscape."
+    },
+    {
+      "id": "c27b75374e",
+      "en": "non-indigenous community",
+      "zh": "非原住民社区/群体",
+      "type": "短语",
+      "cat": "文化遗产与景观",
+      "group": "文化遗产与景观",
+      "example": "The map educates the local non-indigenous community about Indigenous cultural values."
+    },
+    {
+      "id": "ba89600045",
+      "en": "teaching aid",
+      "zh": "教具 / 教学辅助工具",
+      "type": "短语",
+      "cat": "文化遗产与景观",
+      "group": "文化遗产与景观",
+      "example": "The map acts as a teaching aid for younger community members."
+    },
+    {
+      "id": "d2633b4d65",
+      "en": "totems",
+      "zh": "图腾",
+      "type": "单词",
+      "cat": "文化遗产与景观",
+      "group": "文化遗产与景观",
+      "example": "The map depicts stories, totems, and significant places within the landscape."
+    },
+    {
+      "id": "1a41c2fe91",
+      "en": "self-determination",
+      "zh": "自决 / 自主决定权",
+      "type": "单词",
+      "cat": "文化遗产与景观",
+      "group": "文化遗产与景观",
+      "example": "Community mapping initiatives aim to enhance Indigenous self-determination."
+    },
+    {
+      "id": "a76cad4064",
+      "en": "politics of heritage and identity",
+      "zh": "遗产与身份认同政治",
+      "type": "短语",
+      "cat": "文化遗产与景观",
+      "group": "文化遗产与景观",
+      "example": "Research partnerships are reviewed in reference to the politics of heritage and identity."
+    },
+    {
+      "id": "0a9fdd63cf",
+      "en": "meshed with",
+      "zh": "契合 / 交织融合",
+      "type": "固定搭配",
+      "cat": "学术论文写作",
+      "group": "学术论文写作",
+      "example": "The goals of archaeologists meshed with those of local community mappers."
+    },
+    {
+      "id": "b7f1e4ce91",
+      "en": "cartographic literacy",
+      "zh": "制图素养 / 识图与制图能力",
+      "type": "短语",
+      "cat": "空间规划与GIS",
+      "group": "空间规划与GIS",
+      "example": "Participants joined the project to gain cartographic literacy and practical skills."
+    },
+    {
+      "id": "6c829bede3",
+      "en": "community authority",
+      "zh": "社区主导权 / 社区权威",
+      "type": "短语",
+      "cat": "文化遗产与景观",
+      "group": "文化遗产与景观",
+      "example": "Community authority over the project proved essential to its long-term success."
+    },
+    {
+      "id": "9fe4b52e6f",
+      "en": "practices of governance",
+      "zh": "治理实践 / 治理方式",
+      "type": "短语",
+      "cat": "文化遗产与景观",
+      "group": "文化遗产与景观",
+      "example": "The program combined traditional practices of governance with new mapping technologies."
+    },
+    {
+      "id": "3865394e77",
+      "en": "thematic maps",
+      "zh": "专题地图",
+      "type": "短语",
+      "cat": "空间规划与GIS",
+      "group": "空间规划与GIS",
+      "example": "Protocols were developed for selecting features and topics for thematic maps."
+    },
+    {
+      "id": "29151cd044",
+      "en": "community consensus",
+      "zh": "社区共识",
+      "type": "短语",
+      "cat": "文化遗产与景观",
+      "group": "文化遗产与景观",
+      "example": "Clear protocols helped gain community consensus on map content."
+    },
+    {
+      "id": "c46ebea9a4",
+      "en": "transmodern approach",
+      "zh": "超现代视角/路径",
+      "type": "短语",
+      "cat": "研究与实验方法",
+      "group": "研究与实验方法",
+      "example": "The paper reflects on a transmodern approach to Indigenous mapping partnerships."
+    },
+    {
+      "id": "6d59f8f4eb",
+      "en": "Indigenous",
+      "zh": "原住民的 / 本土的 / 土著的",
+      "type": "单词",
+      "cat": "文化遗产与景观",
+      "group": "文化遗产与景观",
+      "example": "Indigenous communities combine traditional knowledge with mapping tools to support self-determination."
+    },
+    {
+      "id": "fdbdff8a84",
+      "en": "critically reviewed",
+      "zh": "批判性地审视 / 深入评述",
+      "type": "固定搭配",
+      "cat": "学术论文写作",
+      "group": "学术论文写作",
+      "example": "Partnership challenges are critically reviewed in reference to heritage politics."
+    },
+    {
+      "id": "ad7fe81e68",
+      "en": "in reference to",
+      "zh": "针对…… / 结合……背景",
+      "type": "固定搭配",
+      "cat": "学术论文写作",
+      "group": "学术论文写作",
+      "example": "Mapping challenges are examined in reference to local identity politics."
+    },
+    {
+      "id": "5bea3dd182",
+      "en": "research partnerships",
+      "zh": "研究伙伴关系",
+      "type": "短语",
+      "cat": "研究与实验方法",
+      "group": "研究与实验方法",
+      "example": "Equitable research partnerships require mutual trust and shared decision-making."
+    },
+    {
+      "id": "8ae1d7e0e5",
+      "en": "enhance self-determination",
+      "zh": "增强自决权 / 提升自主能力",
+      "type": "固定搭配",
+      "cat": "文化遗产与景观",
+      "group": "文化遗产与景观",
+      "example": "Community mappers joined the initiative to enhance self-determination."
+    },
+    {
+      "id": "b5c1e19856",
+      "en": "improve life opportunities",
+      "zh": "改善生活发展机会",
+      "type": "固定搭配",
+      "cat": "学术论文写作",
+      "group": "学术论文写作",
+      "example": "Acquiring technical and mapping skills can improve life opportunities for residents."
+    },
+    {
+      "id": "120fcc2390",
+      "en": "a broad base of participation",
+      "zh": "广泛的参与基础",
+      "type": "短语",
+      "cat": "研究与实验方法",
+      "group": "研究与实验方法",
+      "example": "A broad base of participation across ages and genders strengthened the project."
+    },
+    {
+      "id": "ab6ff2c0ff",
+      "en": "proven essential to",
+      "zh": "事实证明对……至关重要",
+      "type": "固定搭配",
+      "cat": "学术论文写作",
+      "group": "学术论文写作",
+      "example": "Community authority has proven essential to sustaining participatory mapping."
+    },
+    {
+      "id": "8e8969d547",
+      "en": "organizational model",
+      "zh": "组织模式",
+      "type": "短语",
+      "cat": "研究与实验方法",
+      "group": "研究与实验方法",
+      "example": "The paper outlines the community organizational model behind the mapping effort."
+    },
+    {
+      "id": "66203c461b",
+      "en": "protocols",
+      "zh": "规程 / 准则 / 操作规范",
+      "type": "单词",
+      "cat": "研究与实验方法",
+      "group": "研究与实验方法",
+      "example": "Clear protocols guided how map topics were selected and approved."
+    },
+    {
+      "id": "12559ee836",
+      "en": "features (in mapping/GIS)",
+      "zh": "地理要素（点、线、面地物）",
+      "type": "单词",
+      "cat": "空间规划与GIS",
+      "group": "空间规划与GIS",
+      "example": "Participants established protocols for selecting features for thematic maps."
+    },
+    {
+      "id": "03279bad62",
+      "en": "reflects on",
+      "zh": "反思 / 深入探讨",
+      "type": "固定搭配",
+      "cat": "学术论文写作",
+      "group": "学术论文写作",
+      "example": "The concluding section reflects on the future of community-led mapping."
     }
   ]
 }

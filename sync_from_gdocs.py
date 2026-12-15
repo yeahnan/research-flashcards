@@ -47,26 +47,28 @@ def fetch_doc_text(doc_id: str) -> str:
 
 
 def extract_cards_from_text(text: str) -> list:
-    # 还原 Google Docs Markdown 导出的转义括号
-    cleaned = text.replace(r"\[", "[").replace(r"\]", "]")
-    # 去除可能存在的代码块标记
+    # 还原 Google Docs Markdown 导出的常见转义符
+    cleaned = text
+    for esc, rep in [(r"\[", "["), (r"\]", "]"), (r"\_", "_"), (r"\*", "*"), (r"\-", "-"), (r"\~", "~")]:
+        cleaned = cleaned.replace(esc, rep)
+    # 去除可能存在的代码块标记与智能引号
     cleaned = re.sub(r"```(?:json)?", "", cleaned)
+    cleaned = cleaned.replace("“", '"').replace("”", '"')
 
     cards = []
     decoder = json.JSONDecoder()
     idx = 0
     n = len(cleaned)
 
+    # 逐个解析 JSON 对象 {...}，比整块解析 [...] 容错率高得多
     while idx < n:
-        pos = cleaned.find("[", idx)
+        pos = cleaned.find("{", idx)
         if pos == -1:
             break
         try:
             obj, end = decoder.raw_decode(cleaned, pos)
-            if isinstance(obj, list):
-                for item in obj:
-                    if isinstance(item, dict) and item.get("en") and item.get("zh"):
-                        cards.append(item)
+            if isinstance(obj, dict) and obj.get("en") and obj.get("zh"):
+                cards.append(obj)
             idx = end
         except json.JSONDecodeError:
             idx = pos + 1
