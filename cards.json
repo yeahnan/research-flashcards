@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-15 20:35",
+  "updatedAt": "2026-12-21 22:56",
   "docId": "1q_DXv195HaOhiS5G5XkywKmvhE3BzzCqva3voNne8kk",
-  "total": 99,
+  "total": 159,
   "cards": [
     {
       "id": "878f4128f6",
@@ -893,6 +893,546 @@
       "cat": "学术论文写作",
       "group": "学术论文写作",
       "example": "The concluding section reflects on the future of community-led mapping."
+    },
+    {
+      "id": "3eef96312c",
+      "en": "memory-work",
+      "zh": "记忆工作 / 记忆实践",
+      "type": "短语",
+      "cat": "文化遗产与景观",
+      "group": "文化遗产与景观",
+      "example": "The partnership carries out the memory-work of publicly working through historical wounds."
+    },
+    {
+      "id": "6e72b86f55",
+      "en": "restorative cartography",
+      "zh": "修复性制图 / 治愈性制图",
+      "type": "短语",
+      "cat": "空间规划与GIS",
+      "group": "空间规划与GIS",
+      "example": "Restorative cartography uses mapping to address historical trauma and displaced communities."
+    },
+    {
+      "id": "b3aca6a444",
+      "en": "urban renewal / removal",
+      "zh": "城市更新 / 拆迁清除",
+      "type": "短语",
+      "cat": "空间规划与GIS",
+      "group": "空间规划与GIS",
+      "example": "The study maps African American places displaced by urban renewal/removal in the 1950s."
+    },
+    {
+      "id": "77e197a74a",
+      "en": "community-academic partnership",
+      "zh": "社区—学术合作关系",
+      "type": "短语",
+      "cat": "研究与实验方法",
+      "group": "研究与实验方法",
+      "example": "Faculty and students engaged in a long-standing community-academic partnership."
+    },
+    {
+      "id": "40cc0daf6a",
+      "en": "heritage advocacy organization",
+      "zh": "遗产倡导组织",
+      "type": "短语",
+      "cat": "文化遗产与景观",
+      "group": "文化遗产与景观",
+      "example": "A local heritage advocacy organization led the restorative mapping initiative."
+    },
+    {
+      "id": "9c4416e32c",
+      "en": "geo-memory overlay",
+      "zh": "地理记忆叠加层",
+      "type": "短语",
+      "cat": "空间规划与GIS",
+      "group": "空间规划与GIS",
+      "example": "A geo-memory overlay drapes pre-urban renewal locations on top of contemporary city maps."
+    },
+    {
+      "id": "570c705664",
+      "en": "occluded history",
+      "zh": "被遮蔽的历史 / 被隐没的历史",
+      "type": "短语",
+      "cat": "文化遗产与景观",
+      "group": "文化遗产与景观",
+      "example": "The map provokes a reckoning with the city's occluded history of Black place-making."
+    },
+    {
+      "id": "c9472f7f8f",
+      "en": "place-making",
+      "zh": "场所营造 / 地方建构",
+      "type": "单词",
+      "cat": "文化遗产与景观",
+      "group": "文化遗产与景观",
+      "example": "The project highlights the history of Black urban place-making."
+    },
+    {
+      "id": "d14a2e4acd",
+      "en": "historical justice",
+      "zh": "历史正义",
+      "type": "短语",
+      "cat": "文化遗产与景观",
+      "group": "文化遗产与景观",
+      "example": "Cartography can serve as a transformative tool of historical justice."
+    },
+    {
+      "id": "1eb23d702b",
+      "en": "transformative potential",
+      "zh": "变革性潜力",
+      "type": "短语",
+      "cat": "学术论文写作",
+      "group": "学术论文写作",
+      "example": "Realizing the transformative potential of cartography requires centering local knowledge."
+    },
+    {
+      "id": "6585323444",
+      "en": "long-standing and ongoing",
+      "zh": "长期存在且仍在进行中的",
+      "type": "固定搭配",
+      "cat": "学术论文写作",
+      "group": "学术论文写作",
+      "example": "They maintain a long-standing and ongoing partnership with the cultural center."
+    },
+    {
+      "id": "cc09ebff0a",
+      "en": "working through the wounds of ...",
+      "zh": "正视并逐步疗愈……带来的创伤",
+      "type": "固定搭配",
+      "cat": "学术论文写作",
+      "group": "学术论文写作",
+      "example": "Public mapping helps communities work through the wounds of racist urban development."
+    },
+    {
+      "id": "80c99dbbb5",
+      "en": "destroyed or displaced by ...",
+      "zh": "被……摧毁或迫迁的",
+      "type": "固定搭配",
+      "cat": "学术论文写作",
+      "group": "学术论文写作",
+      "example": "The project honors institutions destroyed or displaced by mid-century urban renewal."
+    },
+    {
+      "id": "b7ac3d2877",
+      "en": "draping ... on top of ...",
+      "zh": "将……覆盖/叠加在……之上",
+      "type": "固定搭配",
+      "cat": "空间规划与GIS",
+      "group": "空间规划与GIS",
+      "example": "Draping historical locations on top of modern maps creates strong visual contrast."
+    },
+    {
+      "id": "1a0516a5c3",
+      "en": "provoke a reckoning with ...",
+      "zh": "引发对……的直面/清算/反思",
+      "type": "固定搭配",
+      "cat": "学术论文写作",
+      "group": "学术论文写作",
+      "example": "The overlay seeks to provoke a reckoning with the city's erased past."
+    },
+    {
+      "id": "8b7eceedee",
+      "en": "delve (conceptually and operationally) into ...",
+      "zh": "从概念上和操作层面上深入探讨……",
+      "type": "固定搭配",
+      "cat": "学术论文写作",
+      "group": "学术论文写作",
+      "example": "This paper delves conceptually and operationally into what restorative cartography is."
+    },
+    {
+      "id": "68d7a27197",
+      "en": "centering ... ways of knowing and mapping",
+      "zh": "以……的认知方式与制图方式为中心",
+      "type": "固定搭配",
+      "cat": "研究与实验方法",
+      "group": "研究与实验方法",
+      "example": "Geospatial scientists must center Black ways of knowing and mapping."
+    },
+    {
+      "id": "8647f0b883",
+      "en": "recasting ... as ...",
+      "zh": "将……重新定义为 / 重塑为……",
+      "type": "固定搭配",
+      "cat": "学术论文写作",
+      "group": "学术论文写作",
+      "example": "The approach recasts technical mapping operations as emotionally-laden recovery practices."
+    },
+    {
+      "id": "2ad5495545",
+      "en": "economic precarity",
+      "zh": "经济脆弱性 / 经济不稳定状态",
+      "type": "短语",
+      "cat": "文化遗产与景观",
+      "group": "文化遗产与景观",
+      "example": "Cultural heritage faces accelerating threats from climate change and economic precarity."
+    },
+    {
+      "id": "5f3a6f699a",
+      "en": "colonial extraction",
+      "zh": "殖民掠夺 / 殖民开采",
+      "type": "短语",
+      "cat": "文化遗产与景观",
+      "group": "文化遗产与景观",
+      "example": "Many regions still experience the enduring impacts of colonial extraction."
+    },
+    {
+      "id": "5926ecf41e",
+      "en": "vernacular compounds",
+      "zh": "乡土院落 / 本土传统大院",
+      "type": "短语",
+      "cat": "文化遗产与景观",
+      "group": "文化遗产与景观",
+      "example": "The architectural landscape includes colonial buildings, vernacular compounds, and sacred sites."
+    },
+    {
+      "id": "758399e70d",
+      "en": "geospatial documentation",
+      "zh": "地理空间建档 / 空间记录",
+      "type": "短语",
+      "cat": "空间规划与GIS",
+      "group": "空间规划与GIS",
+      "example": "The project integrates oral histories and geospatial documentation of endangered buildings."
+    },
+    {
+      "id": "38375a0eb4",
+      "en": "memoryscapes",
+      "zh": "记忆景观",
+      "type": "单词",
+      "cat": "文化遗产与景观",
+      "group": "文化遗产与景观",
+      "example": "Multidisciplinary records capture endangered buildings and local memoryscapes."
+    },
+    {
+      "id": "6a1f81f900",
+      "en": "curated narratives",
+      "zh": "策展式叙事 / 经筛选编排的叙事",
+      "type": "短语",
+      "cat": "文化遗产与景观",
+      "group": "文化遗产与景观",
+      "example": "The ArcGIS Hub disseminates spatial data alongside curated narratives."
+    },
+    {
+      "id": "776153ae83",
+      "en": "postcustodial archival frameworks",
+      "zh": "后保管主义档案框架",
+      "type": "短语",
+      "cat": "研究与实验方法",
+      "group": "研究与实验方法",
+      "example": "Postcustodial archival frameworks keep ownership of cultural records within communities."
+    },
+    {
+      "id": "7a2b52c186",
+      "en": "decolonial archival frameworks",
+      "zh": "去殖民化档案框架",
+      "type": "短语",
+      "cat": "研究与实验方法",
+      "group": "研究与实验方法",
+      "example": "Situated within decolonial archival frameworks, the project prioritizes local authority."
+    },
+    {
+      "id": "86e6ef5d71",
+      "en": "research data services",
+      "zh": "研究数据服务",
+      "type": "短语",
+      "cat": "研究与实验方法",
+      "group": "研究与实验方法",
+      "example": "Libraries and research data services support long-term digital preservation."
+    },
+    {
+      "id": "493c262ae1",
+      "en": "accelerating threats from ...",
+      "zh": "来自……的日益加剧的威胁",
+      "type": "固定搭配",
+      "cat": "学术论文写作",
+      "group": "学术论文写作",
+      "example": "Coastal heritage faces accelerating threats from climate change and rapid urbanization."
+    },
+    {
+      "id": "4ee2636704",
+      "en": "exemplifies these intersecting pressures",
+      "zh": "集中体现了这些交织的压力",
+      "type": "固定搭配",
+      "cat": "学术论文写作",
+      "group": "学术论文写作",
+      "example": "Porto-Novo exemplifies these intersecting environmental and economic pressures."
+    },
+    {
+      "id": "5abc9cea4d",
+      "en": "deteriorating or undocumented",
+      "zh": "正在损毁或缺乏记录的",
+      "type": "固定搭配",
+      "cat": "学术论文写作",
+      "group": "学术论文写作",
+      "example": "Many historic structures are deteriorating or undocumented, placing knowledge at risk."
+    },
+    {
+      "id": "f33f9e54a1",
+      "en": "anchored at ... and cocreated with ...",
+      "zh": "依托于……，并与……共同创建",
+      "type": "固定搭配",
+      "cat": "学术论文写作",
+      "group": "学术论文写作",
+      "example": "Anchored at a university and cocreated with local partners, the initiative bridges disciplines."
+    },
+    {
+      "id": "e43c264ffc",
+      "en": "multidimensional record",
+      "zh": "多维度记录",
+      "type": "短语",
+      "cat": "研究与实验方法",
+      "group": "研究与实验方法",
+      "example": "Combining LiDAR and oral histories creates a multidimensional record of heritage."
+    },
+    {
+      "id": "d1fa861e4e",
+      "en": "preserves and disseminates ... alongside ...",
+      "zh": "在保存和传播……的同时，也呈现……",
+      "type": "固定搭配",
+      "cat": "学术论文写作",
+      "group": "学术论文写作",
+      "example": "The platform preserves and disseminates spatial data alongside curated community stories."
+    },
+    {
+      "id": "4280c0fa52",
+      "en": "situated within ...",
+      "zh": "置于……框架/语境之中",
+      "type": "固定搭配",
+      "cat": "学术论文写作",
+      "group": "学术论文写作",
+      "example": "Situated within postcustodial frameworks, the project ensures community control."
+    },
+    {
+      "id": "ac01ce1e40",
+      "en": "prioritizes ... while leveraging ...",
+      "zh": "优先保障……，同时充分利用……",
+      "type": "固定搭配",
+      "cat": "学术论文写作",
+      "group": "学术论文写作",
+      "example": "The team prioritizes community authority while leveraging library-supported infrastructures."
+    },
+    {
+      "id": "96de8c194c",
+      "en": "nature–culture interactions",
+      "zh": "自然—文化互动",
+      "type": "短语",
+      "cat": "文化遗产与景观",
+      "group": "文化遗产与景观",
+      "example": "Islands represent complex cultural landscapes shaped by unique nature–culture interactions."
+    },
+    {
+      "id": "4df879c6a5",
+      "en": "viticulture",
+      "zh": "葡萄栽培 / 酿酒葡萄种植",
+      "type": "单词",
+      "cat": "文化遗产与景观",
+      "group": "文化遗产与景观",
+      "example": "Traditional practices such as viticulture and fishing define the island's heritage."
+    },
+    {
+      "id": "24fca7fe58",
+      "en": "commodification",
+      "zh": "商品化",
+      "type": "单词",
+      "cat": "文化遗产与景观",
+      "group": "文化遗产与景观",
+      "example": "Increasing tourist pressure has led to the commodification of the cultural environment."
+    },
+    {
+      "id": "eff0da67ec",
+      "en": "living heritage site",
+      "zh": "活态遗产地",
+      "type": "短语",
+      "cat": "文化遗产与景观",
+      "group": "文化遗产与景观",
+      "example": "Recognizing the island as a living heritage site informs its conservation strategy."
+    },
+    {
+      "id": "8a1607a82c",
+      "en": "integrated conservation strategy",
+      "zh": "综合保护策略",
+      "type": "短语",
+      "cat": "空间规划与GIS",
+      "group": "空间规划与GIS",
+      "example": "The study proposes an integrated conservation strategy rooted in participatory methods."
+    },
+    {
+      "id": "95fabea62c",
+      "en": "multi-scalar analysis",
+      "zh": "多尺度分析",
+      "type": "短语",
+      "cat": "空间规划与GIS",
+      "group": "空间规划与GIS",
+      "example": "Integrating diverse records enables multi-scalar analysis of the island's evolving structure."
+    },
+    {
+      "id": "b77406817d",
+      "en": "human–space–nature relations",
+      "zh": "人—空间—自然关系",
+      "type": "短语",
+      "cat": "文化遗产与景观",
+      "group": "文化遗产与景观",
+      "example": "Interviews enrich the GIS system by offering insights into human–space–nature relations."
+    },
+    {
+      "id": "8c55e5f0f9",
+      "en": "living archive",
+      "zh": "活态档案 / 动态档案",
+      "type": "短语",
+      "cat": "文化遗产与景观",
+      "group": "文化遗产与景观",
+      "example": "The platform functions as a living archive open to continuous community updates."
+    },
+    {
+      "id": "cf123393eb",
+      "en": "open data access",
+      "zh": "开放数据获取 / 数据开放共享",
+      "type": "短语",
+      "cat": "空间规划与GIS",
+      "group": "空间规划与GIS",
+      "example": "Through participatory mapping and open data access, the project fosters local awareness."
+    },
+    {
+      "id": "0bc9c030e2",
+      "en": "replicable model",
+      "zh": "可复制模式 / 可推广范式",
+      "type": "短语",
+      "cat": "学术论文写作",
+      "group": "学术论文写作",
+      "example": "The GIS platform offers a replicable model for managing environmentally sensitive landscapes."
+    },
+    {
+      "id": "6c3fb80df1",
+      "en": "rooted in participatory and interdisciplinary methods",
+      "zh": "植根于参与式与跨学科方法",
+      "type": "固定搭配",
+      "cat": "学术论文写作",
+      "group": "学术论文写作",
+      "example": "The conservation plan is rooted in participatory and interdisciplinary methods."
+    },
+    {
+      "id": "b6161edc12",
+      "en": "draws on expertise from ...",
+      "zh": "汲取来自……领域的专业知识",
+      "type": "固定搭配",
+      "cat": "学术论文写作",
+      "group": "学术论文写作",
+      "example": "The research draws on expertise from urban planning, architecture, and history."
+    },
+    {
+      "id": "7a3fc9f4b8",
+      "en": "fosters local awareness, ownership, and involvement",
+      "zh": "培育本地意识、主人翁感与参与度",
+      "type": "固定搭配",
+      "cat": "学术论文写作",
+      "group": "学术论文写作",
+      "example": "Community mapping fosters local awareness, ownership, and involvement in conservation."
+    },
+    {
+      "id": "d2029be1a4",
+      "en": "cultural heritage management",
+      "zh": "文化遗产管理",
+      "type": "短语",
+      "cat": "文化遗产与景观",
+      "group": "文化遗产与景观",
+      "example": "GIS provides useful tools for cultural heritage management and documentation."
+    },
+    {
+      "id": "f5a5dbcbd1",
+      "en": "archaeological site",
+      "zh": "考古遗址",
+      "type": "短语",
+      "cat": "文化遗产与景观",
+      "group": "文化遗产与景观",
+      "example": "The author developed a GIS application for the archaeological site of Solunto."
+    },
+    {
+      "id": "5587622885",
+      "en": "documentation",
+      "zh": "建档 / 系统记录",
+      "type": "单词",
+      "cat": "研究与实验方法",
+      "group": "研究与实验方法",
+      "example": "Systematic documentation is essential in archaeological studies to produce knowledge."
+    },
+    {
+      "id": "89948c7f48",
+      "en": "monitoring",
+      "zh": "监测",
+      "type": "单词",
+      "cat": "研究与实验方法",
+      "group": "研究与实验方法",
+      "example": "GIS enables ongoing monitoring of archaeological finds and site conditions."
+    },
+    {
+      "id": "896b561177",
+      "en": "preservation / conservative process",
+      "zh": "保护 / 保护性工作流程",
+      "type": "短语",
+      "cat": "文化遗产与景观",
+      "group": "文化遗产与景观",
+      "example": "Many disciplines involved in the conservation process need to be coordinated."
+    },
+    {
+      "id": "57cb773ae7",
+      "en": "maintenance",
+      "zh": "日常维护 / 保养",
+      "type": "单词",
+      "cat": "文化遗产与景观",
+      "group": "文化遗产与景观",
+      "example": "Regular maintenance is a proactive way to protect archaeological heritage."
+    },
+    {
+      "id": "794d0eabf7",
+      "en": "restoration management",
+      "zh": "修复管理",
+      "type": "短语",
+      "cat": "文化遗产与景观",
+      "group": "文化遗产与景观",
+      "example": "The GIS model supports both archaeological research and restoration management."
+    },
+    {
+      "id": "d5472cde09",
+      "en": "ruins",
+      "zh": "遗迹 / 废墟遗址",
+      "type": "单词",
+      "cat": "文化遗产与景观",
+      "group": "文化遗产与景观",
+      "example": "The ruins of the ancient Sicilian town were rediscovered in the sixteenth century."
+    },
+    {
+      "id": "e164669ff6",
+      "en": "diggings / excavations",
+      "zh": "发掘工作 / 考古发掘（正式写作推荐 excavations）",
+      "type": "单词",
+      "cat": "研究与实验方法",
+      "group": "研究与实验方法",
+      "example": "Archaeological excavations have continued at the site since its rediscovery."
+    },
+    {
+      "id": "d0c5b38820",
+      "en": "be composed of ...",
+      "zh": "由……组成",
+      "type": "固定搭配",
+      "cat": "学术论文写作",
+      "group": "学术论文写作",
+      "example": "Documentation is composed of archaeological, technological, and geographical components."
+    },
+    {
+      "id": "ef673e9134",
+      "en": "check the level of preservation",
+      "zh": "评估/检查保存状况",
+      "type": "固定搭配",
+      "cat": "文化遗产与景观",
+      "group": "文化遗产与景观",
+      "example": "GIS tools help check the level of preservation of historic monuments."
+    },
+    {
+      "id": "8392ea4dae",
+      "en": "be coordinated by ...",
+      "zh": "由……进行统筹协调",
+      "type": "固定搭配",
+      "cat": "学术论文写作",
+      "group": "学术论文写作",
+      "example": "Multiple disciplines involved in conservation need to be coordinated by a unified system."
     }
   ]
 }
