@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-21 22:56",
+  "updatedAt": "2026-12-24 00:01",
   "docId": "1q_DXv195HaOhiS5G5XkywKmvhE3BzzCqva3voNne8kk",
-  "total": 159,
+  "total": 209,
   "cards": [
     {
       "id": "878f4128f6",
@@ -1433,6 +1433,456 @@
       "cat": "学术论文写作",
       "group": "学术论文写作",
       "example": "Multiple disciplines involved in conservation need to be coordinated by a unified system."
+    },
+    {
+      "id": "0fec0b03c0",
+      "en": "widespread cultural heritage / widespread heritage",
+      "zh": "扩散性文化遗产 / 零散分布的遗产",
+      "type": "短语",
+      "cat": "文化遗产与景观",
+      "group": "文化遗产与景观",
+      "example": "The methodology recovers knowledge from restoration site interventions on widespread cultural heritage."
+    },
+    {
+      "id": "5b851bbe25",
+      "en": "restoration site interventions",
+      "zh": "修复施工现场干预",
+      "type": "短语",
+      "cat": "文化遗产与景观",
+      "group": "文化遗产与景观",
+      "example": "Preserving the memory of restoration site interventions is crucial for future management."
+    },
+    {
+      "id": "3b44daae48",
+      "en": "georeferenced GIS model",
+      "zh": "地理配准/地理参考的 GIS 模型",
+      "type": "短语",
+      "cat": "空间规划与GIS",
+      "group": "空间规划与GIS",
+      "example": "The digital sheet was integrated within a georeferenced GIS model."
+    },
+    {
+      "id": "b86e6dc0a1",
+      "en": "semantic model",
+      "zh": "语义模型",
+      "type": "短语",
+      "cat": "空间规划与GIS",
+      "group": "空间规划与GIS",
+      "example": "Geometric-spatial data were integrated into a semantic model to preserve conservation memory."
+    },
+    {
+      "id": "ea50d52c0d",
+      "en": "multi-layered historic city",
+      "zh": "多层次历史名城",
+      "type": "短语",
+      "cat": "文化遗产与景观",
+      "group": "文化遗产与景观",
+      "example": "The buildings are part of a vast heritage within the multi-layered historic city."
+    },
+    {
+      "id": "664cedb9df",
+      "en": "recovering the knowledge emerging from ...",
+      "zh": "回收/沉淀源于……的知识",
+      "type": "固定搭配",
+      "cat": "学术论文写作",
+      "group": "学术论文写作",
+      "example": "The study defines a digital methodology for recovering knowledge emerging from site interventions."
+    },
+    {
+      "id": "33d29ffba1",
+      "en": "virtuous management",
+      "zh": "良性管理 / 科学可持续的管理",
+      "type": "短语",
+      "cat": "文化遗产与景观",
+      "group": "文化遗产与景观",
+      "example": "Updated knowledge supports the virtuous management of future interventions on the asset."
+    },
+    {
+      "id": "40c63e9f27",
+      "en": "disaster management",
+      "zh": "灾害管理 / 灾后应急与风险管理",
+      "type": "短语",
+      "cat": "文化遗产与景观",
+      "group": "文化遗产与景观",
+      "example": "Disaster management frequently has to deal with cultural heritage preservation and reconstruction."
+    },
+    {
+      "id": "cc492432f8",
+      "en": "risk typologies",
+      "zh": "风险类型学 / 风险分类",
+      "type": "短语",
+      "cat": "研究与实验方法",
+      "group": "研究与实验方法",
+      "example": "It is possible to conceive two different risk typologies for cultural heritage."
+    },
+    {
+      "id": "bab1055ce3",
+      "en": "planned maintenance vs. extraordinary restorations",
+      "zh": "计划性日常维护 vs. 非常规/抢救性修复",
+      "type": "短语",
+      "cat": "文化遗产与景观",
+      "group": "文化遗产与景观",
+      "example": "Complete documentation guides both planned maintenance and extraordinary restorations."
+    },
+    {
+      "id": "eb98a60f3a",
+      "en": "shape and radiometric data",
+      "zh": "几何形态数据与辐射/光谱属性数据",
+      "type": "短语",
+      "cat": "空间规划与GIS",
+      "group": "空间规划与GIS",
+      "example": "A 3D realistic model provides both shape and radiometric data depending on the level of inquiry."
+    },
+    {
+      "id": "bc7626ec89",
+      "en": "unique site reference system",
+      "zh": "统一场地参考系",
+      "type": "短语",
+      "cat": "空间规划与GIS",
+      "group": "空间规划与GIS",
+      "example": "Adopting a unique site reference system allows surveys from different epochs to be integrated."
+    },
+    {
+      "id": "8233d6a58b",
+      "en": "alphanumeric information",
+      "zh": "字母数字属性信息",
+      "type": "短语",
+      "cat": "空间规划与GIS",
+      "group": "空间规划与GIS",
+      "example": "Alphanumeric information from various studies can be linked to the geometric base in a GIS."
+    },
+    {
+      "id": "362b35d74d",
+      "en": "digital photogrammetry",
+      "zh": "数字摄影测量",
+      "type": "短语",
+      "cat": "空间规划与GIS",
+      "group": "空间规划与GIS",
+      "example": "The article focuses on the integrated use of digital photogrammetry and LiDAR."
+    },
+    {
+      "id": "4ce7ae4c20",
+      "en": "solid image",
+      "zh": "实体影像 / 含三维度量信息的影像",
+      "type": "短语",
+      "cat": "空间规划与GIS",
+      "group": "空间规划与GIS",
+      "example": "A solid image adds 3D metric information to a 2D monoscopic photo for non-expert users."
+    },
+    {
+      "id": "dac5dd8bc3",
+      "en": "monoscopic image",
+      "zh": "单视影像 / 单目影像",
+      "type": "短语",
+      "cat": "空间规划与GIS",
+      "group": "空间规划与GIS",
+      "example": "Users can manage 3D data by simply viewing a 2D monoscopic image."
+    },
+    {
+      "id": "9c53d021cb",
+      "en": "depending on the level of inquiry",
+      "zh": "视探究/精细化层级而定",
+      "type": "固定搭配",
+      "cat": "学术论文写作",
+      "group": "学术论文写作",
+      "example": "Users can retrieve differently detailed data depending on the level of inquiry."
+    },
+    {
+      "id": "f30712a3fb",
+      "en": "widespread, albeit punctiform heritage",
+      "zh": "扩散但呈点状分布的遗产",
+      "type": "短语",
+      "cat": "文化遗产与景观",
+      "group": "文化遗产与景观",
+      "example": "Strong similarities in materials and techniques configure the stone bridges as a widespread, albeit punctiform, heritage."
+    },
+    {
+      "id": "8c2cc7dffc",
+      "en": "Geomatics",
+      "zh": "测绘学 / 地理信息科学与技术",
+      "type": "单词",
+      "cat": "空间规划与GIS",
+      "group": "空间规划与GIS",
+      "example": "Geomatics aims to measure objects with known precision, from the Earth down to small artifacts."
+    },
+    {
+      "id": "98b385b20d",
+      "en": "georeferenced point clouds",
+      "zh": "地理配准点云",
+      "type": "短语",
+      "cat": "空间规划与GIS",
+      "group": "空间规划与GIS",
+      "example": "Final deliverables such as georeferenced point clouds and orthophotos were archived in a GIS."
+    },
+    {
+      "id": "6e287a9e56",
+      "en": "orthophotos",
+      "zh": "正射影像图",
+      "type": "单词",
+      "cat": "空间规划与GIS",
+      "group": "空间规划与GIS",
+      "example": "Georeferenced point clouds, drawings, and orthophotos were collected in the spatial information system."
+    },
+    {
+      "id": "164cf8c441",
+      "en": "spatial information system",
+      "zh": "空间信息系统",
+      "type": "短语",
+      "cat": "空间规划与GIS",
+      "group": "空间规划与GIS",
+      "example": "All digitization deliverables were collected in a dedicated spatial information system."
+    },
+    {
+      "id": "69f08aded8",
+      "en": "deliverables",
+      "zh": "交付成果 / 产出物",
+      "type": "单词",
+      "cat": "研究与实验方法",
+      "group": "研究与实验方法",
+      "example": "The results reflected the diverse deliverables of the summer school."
+    },
+    {
+      "id": "398263716e",
+      "en": "can be ascribed to ...",
+      "zh": "可归因于 / 可划归到……",
+      "type": "固定搭配",
+      "cat": "学术论文写作",
+      "group": "学术论文写作",
+      "example": "These stone bridges can be ascribed to a fairly broad historical period."
+    },
+    {
+      "id": "71e197984c",
+      "en": "configure them as ...",
+      "zh": "将其界定/塑造为……",
+      "type": "固定搭配",
+      "cat": "学术论文写作",
+      "group": "学术论文写作",
+      "example": "Shared construction techniques configure the monuments as a cohesive heritage network."
+    },
+    {
+      "id": "fd41c1386e",
+      "en": "educational toolkit",
+      "zh": "教学工具包 / 教育工具集",
+      "type": "短语",
+      "cat": "研究与实验方法",
+      "group": "研究与实验方法",
+      "example": "One objective of the project is to provide an educational toolkit for heritage documentation."
+    },
+    {
+      "id": "7125a2c515",
+      "en": "academic milieu",
+      "zh": "学术环境 / 学界语境",
+      "type": "短语",
+      "cat": "学术论文写作",
+      "group": "学术论文写作",
+      "example": "Heritage conservation requires incorporating skills and knowledge in the academic milieu."
+    },
+    {
+      "id": "2539dc78c6",
+      "en": "thematic information",
+      "zh": "专题信息",
+      "type": "短语",
+      "cat": "空间规划与GIS",
+      "group": "空间规划与GIS",
+      "example": "The GIS integrates 3D documentation with related thematic information and archive data."
+    },
+    {
+      "id": "bb05e57e7c",
+      "en": "cross-disciplinary collaboration / synergy",
+      "zh": "跨学科协作 / 协同效应",
+      "type": "短语",
+      "cat": "研究与实验方法",
+      "group": "研究与实验方法",
+      "example": "The protocol aims to articulate cross-disciplinary collaboration and synergy among specialists."
+    },
+    {
+      "id": "f70bccf713",
+      "en": "was born out of necessity",
+      "zh": "因现实需求而生 / 应运而生",
+      "type": "固定搭配",
+      "cat": "学术论文写作",
+      "group": "学术论文写作",
+      "example": "The development of a standardized GIS protocol was born out of necessity."
+    },
+    {
+      "id": "83f1cddc72",
+      "en": "provenance / provenance management",
+      "zh": "溯源 / 来源追溯与管理",
+      "type": "短语",
+      "cat": "文化遗产与景观",
+      "group": "文化遗产与景观",
+      "example": "Standardized frameworks support the provenance management of potential looted cultural objects."
+    },
+    {
+      "id": "590e7dc42b",
+      "en": "interoperability",
+      "zh": "互操作性",
+      "type": "单词",
+      "cat": "空间规划与GIS",
+      "group": "空间规划与GIS",
+      "example": "Consistent documentation ensures the interoperability and long-term preservation of heritage data."
+    },
+    {
+      "id": "8fce1ed8a4",
+      "en": "semantic enrichment",
+      "zh": "语义丰富化",
+      "type": "短语",
+      "cat": "空间规划与GIS",
+      "group": "空间规划与GIS",
+      "example": "Standardized vocabularies promote semantic enrichment across museum databases."
+    },
+    {
+      "id": "5880e08613",
+      "en": "ontological framework / temporal ontologies",
+      "zh": "本体框架 / 时间本体",
+      "type": "短语",
+      "cat": "研究与实验方法",
+      "group": "研究与实验方法",
+      "example": "CIDOC CRM provides an ontological framework for modeling heritage entities over time."
+    },
+    {
+      "id": "a4cdea22a1",
+      "en": "controlled vocabularies",
+      "zh": "受控词表",
+      "type": "短语",
+      "cat": "研究与实验方法",
+      "group": "研究与实验方法",
+      "example": "Controlled vocabularies such as Getty AAT standardize descriptive attribute terminology."
+    },
+    {
+      "id": "8c798de1f7",
+      "en": "metadata standards",
+      "zh": "元数据标准",
+      "type": "短语",
+      "cat": "研究与实验方法",
+      "group": "研究与实验方法",
+      "example": "Dublin Core and EDM are used to standardize metadata across cultural property networks."
+    },
+    {
+      "id": "d90ea9c83b",
+      "en": "heterogeneous data sources",
+      "zh": "异构数据源",
+      "type": "短语",
+      "cat": "研究与实验方法",
+      "group": "研究与实验方法",
+      "example": "A key challenge in cultural heritage IT is the integration of heterogeneous data sources."
+    },
+    {
+      "id": "95b545609f",
+      "en": "linked object data",
+      "zh": "关联文物数据",
+      "type": "短语",
+      "cat": "空间规划与GIS",
+      "group": "空间规划与GIS",
+      "example": "Leveraging linked object data enables advanced analysis of object histories."
+    },
+    {
+      "id": "f6f91ccbad",
+      "en": "knowledge graphs",
+      "zh": "知识图谱",
+      "type": "短语",
+      "cat": "空间规划与GIS",
+      "group": "空间规划与GIS",
+      "example": "The model supports the creation of knowledge graphs linking objects, locations, and events."
+    },
+    {
+      "id": "2fdee3e64e",
+      "en": "Heritage Information System (HIS)",
+      "zh": "遗产信息系统",
+      "type": "短语",
+      "cat": "空间规划与GIS",
+      "group": "空间规划与GIS",
+      "example": "A Heritage Information System combines a relational database with GIS technology."
+    },
+    {
+      "id": "9b3190243c",
+      "en": "relational database / geodatabase",
+      "zh": "关系型数据库 / 地理数据库",
+      "type": "短语",
+      "cat": "空间规划与GIS",
+      "group": "空间规划与GIS",
+      "example": "The HIS consists of a relational database linked to a GIS geodatabase."
+    },
+    {
+      "id": "280e4aad40",
+      "en": "heritage ensemble",
+      "zh": "遗产建筑群 / 遗产组合体",
+      "type": "短语",
+      "cat": "文化遗产与景观",
+      "group": "文化遗产与景观",
+      "example": "The case study examines a heritage ensemble of rural architecture and preindustrial elements."
+    },
+    {
+      "id": "0b8c154307",
+      "en": "dispersed preindustrial elements",
+      "zh": "分散式前工业要素",
+      "type": "短语",
+      "cat": "文化遗产与景观",
+      "group": "文化遗产与景观",
+      "example": "Dispersed preindustrial elements are often vulnerable and undocumented."
+    },
+    {
+      "id": "9fe7ac6b1f",
+      "en": "analysis, diagnosis, and reactivation of cultural heritage",
+      "zh": "文化遗产的分析、诊断与活化",
+      "type": "短语",
+      "cat": "文化遗产与景观",
+      "group": "文化遗产与景观",
+      "example": "The approach supports efficiency in the analysis, diagnosis, and reactivation of cultural heritage."
+    },
+    {
+      "id": "ed5651001d",
+      "en": "individually and as a system",
+      "zh": "既作为个体，也作为系统整体",
+      "type": "固定搭配",
+      "cat": "学术论文写作",
+      "group": "学术论文写作",
+      "example": "The HIS enables a complete identification of heritage elements individually and as a system."
+    },
+    {
+      "id": "036da8e430",
+      "en": "mensiochronological features",
+      "zh": "砖石/构件测年特征 / 量度年代学特征",
+      "type": "短语",
+      "cat": "文化遗产与景观",
+      "group": "文化遗产与景观",
+      "example": "Specialists documented dimensional, technical, and mensiochronological features of historic walls."
+    },
+    {
+      "id": "165bc140bf",
+      "en": "Web Map Service (WMS)",
+      "zh": "网络地图服务",
+      "type": "短语",
+      "cat": "空间规划与GIS",
+      "group": "空间规划与GIS",
+      "example": "The geodatabase connects to a WebGIS through a Web Map Service (WMS)."
+    },
+    {
+      "id": "bf9ace8997",
+      "en": "open source software components",
+      "zh": "开源软件组件",
+      "type": "短语",
+      "cat": "空间规划与GIS",
+      "group": "空间规划与GIS",
+      "example": "The entire SIS infrastructure was built using open source software components."
+    },
+    {
+      "id": "9fb947b172",
+      "en": "macro categories",
+      "zh": "大类 / 宏观分类",
+      "type": "短语",
+      "cat": "研究与实验方法",
+      "group": "研究与实验方法",
+      "example": "Over 500 buildings were classified into four macro categories: defensive, religious, residential, and industrial."
+    },
+    {
+      "id": "584dc94155",
+      "en": "mindful and ethically correct solutions",
+      "zh": "审慎且符合伦理的方案",
+      "type": "短语",
+      "cat": "学术论文写作",
+      "group": "学术论文写作",
+      "example": "Multidisciplinary knowledge directs conservation interventions toward mindful and ethically correct solutions."
     }
   ]
 }
